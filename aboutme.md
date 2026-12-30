@@ -12,7 +12,7 @@ All of our Great Danes are family pets that live inside with our large family of
 
 ### Interested?
 
-If you think one of our puppies might be right for you and would like to be notified when we have available puppies or just have some questions, please send a message to morgan@regaldanes.com.
+If you think one of our puppies might be right for you and would like to be notified when we have available puppies or just have some questions, please send an email to morgan@regaldanes.com or use the email button at the bottom of this page.
 
 ### Robin and Morgan - Owner's of Regal Dane's
 

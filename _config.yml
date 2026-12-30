@@ -20,11 +20,11 @@ owners: Robin & Morgan Damron
 ###############################################
 
 navbar-links:
-  About Me: "aboutme"
-  Resources:
-    - Beautiful Jekyll: "https://beautifuljekyll.com"
-    - Learn markdown: "https://www.markdowntutorial.com/"
-  Author's home: "https://deanattali.com"
+  About Us: "aboutme"
+#  Resources:
+#    - Beautiful Jekyll: "https://beautifuljekyll.com"
+#    - Learn markdown: "https://www.markdowntutorial.com/"
+#  Author's home: "https://deanattali.com"
 
 ################
 # --- Logo --- #
@@ -127,7 +127,7 @@ edit_page_button: true
 navbar-var-length: false
 
 # The keywords to associate with your website, for SEO purposes
-keywords: "ohio, great danes, puppies, for sale, regal danes, regal plain"
+keywords: "ohio, great danes, puppies, for sale, regal danes, regal plain, chillicothe, greenfield, washington courthouse, hillsboro"
 
 ######################################
 # --- Colours / background image --- #
