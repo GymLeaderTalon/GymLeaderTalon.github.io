@@ -1,16 +1,19 @@
 ---
 layout: page
-title: About me
-subtitle: Why you'd want to go on a date with me
+title: About Us
+subtitle: The great danes of Regal Plain
 ---
 
-My name is Inigo Montoya. I have the following qualities:
+We are a small hobby breeder on an 8 acre homestead we affectionately call Regal Plain in Greenfield, Ohio.
 
-- I rock a great mustache
-- I'm extremely loyal to my family
+### The Danes
 
-What else do you need?
+All of our Great Danes are family pets that live inside with our large family of 10.  We strive to provide healthy puppies to good homes, our puppies are well socialized by our large family and are used to interacting with adults and small children alike.
 
-### My story
+### Interested?
 
-To be honest, I'm having some trouble remembering right now, so why don't you just watch [my movie](https://en.wikipedia.org/wiki/The_Princess_Bride_%28film%29) and it will answer **all** your questions.
+If you think one of our puppies might be right for you and would like to be notified when we have available puppies or just have some questions, please send a message to morgan@regaldanes.com.
+
+### Robin and Morgan - Owner's of Regal Dane's
+
+![RobinandMorgan](/assets/img/robinandmorgan.JPG)
