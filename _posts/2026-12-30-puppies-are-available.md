@@ -2,9 +2,9 @@
 layout: post
 title: Puppies are Available!
 subtitle: Meet the newest members of the family
-cover-img: /assets/img/bentley2.jpg
-thumbnail-img: /assets/img/bentley2.png
-share-img: /assets/img/bentley2.jpg
+cover-img: /assets/img/Puppies.JPG
+thumbnail-img: /assets/img/Puppies.png
+share-img: /assets/img/Puppies.JPG
 # tags: [books, test]
 # author: Robin Damron II
 ---
